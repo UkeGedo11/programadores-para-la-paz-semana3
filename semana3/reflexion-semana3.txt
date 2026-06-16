@@ -1,0 +1,12 @@
+Reflexion
+
+Git es una herramienta muy importante en el desarrollo de software porque permite mantener un 
+registro detallado de todos los cambios realizados en un proyecto. Gracias a este control de 
+versiones, los desarrolladores pueden recuperar versiones anteriores si ocurre algun error y 
+trabajar de forma mas segura y organizada. Ademas, Git facilita la colaboracion entre varias 
+personas, ya que cada integrante puede realizar cambios sin afectar el trabajo de los demas y 
+combinar sus aportes de manera eficiente. Tambien ayuda a identificar quien realizo cada 
+modificacion y en que momento fue hecha, lo que mejora la trazabilidad y el seguimiento del proyecto. 
+Otra ventaja es que permite experimentar con nuevas ideas sin poner en riesgo la version principal
+del trabajo. Por estas razones, utilizar Git es una practica fundamental para desarrollar software 
+de manera eficiente, profesional y con una mejor organizacion durante todo el proceso de desarrollo.
